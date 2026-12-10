@@ -24,6 +24,9 @@
     "redux": "^4.0.3",
     "redux-thunk": "^2.3.0"
   },
+  "resolutions": {
+    "fsevents": "1.2.13"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
